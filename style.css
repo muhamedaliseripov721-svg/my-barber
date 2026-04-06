@@ -1,0 +1,174 @@
+* {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: 'Segoe UI', Arial, sans-serif;
+      background-color: #0F0F0F;
+      color: #E5E5E5;
+      line-height: 1.6;
+    }
+
+    header {
+      background: linear-gradient(rgba(15,15,15,0.85), rgba(15,15,15,0.9)), 
+      url('https://images.unsplash.com/photo-1503951914875-59e1c1f6a1e3?ixlib=rb-4.0.3&auto=format&fit=crop&q=80') no-repeat center center/cover;
+      height: 100vh;
+      min-height: 650px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      position: relative;
+    }
+
+    .nav {
+      position: absolute;
+      top: 0;
+      width: 100%;
+      padding: 25px 8%;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      z-index: 100;
+    }
+
+    .logo {
+      font-size: 32px;
+      font-weight: 900;
+      letter-spacing: 3px;
+      color: #FF3D00;
+    }
+
+    .nav-links a {
+      color: #E5E5E5;
+      text-decoration: none;
+      margin-left: 35px;
+      font-size: 17px;
+      font-weight: 500;
+      transition: color 0.3s;
+    }
+
+    .nav-links a:hover {
+      color: #FF3D00;
+    }
+
+    .hero-content {
+      max-width: 850px;
+      padding: 0 20px;
+    }
+
+    .hero-content h1 {
+      font-size: 4.8rem;
+      font-weight: 900;
+      margin-bottom: 20px;
+      letter-spacing: 4px;
+    }
+
+    .hero-content p {
+      font-size: 1.5rem;
+      margin-bottom: 45px;
+      opacity: 0.95;
+    }
+
+    .btn {
+      background-color: #FF3D00;
+      color: white;
+      padding: 18px 45px;
+      font-size: 1.2rem;
+      font-weight: 700;
+      border: none;
+      border-radius: 50px;
+      cursor: pointer;
+      text-decoration: none;
+      display: inline-block;
+      transition: all 0.4s;
+    }
+
+    .btn:hover {
+      background-color: #FF5500;
+      transform: scale(1.08);
+    }
+
+    section {
+      padding: 110px 8%;
+    }
+
+    h2 {
+      font-size: 3rem;
+      text-align: center;
+      margin-bottom: 70px;
+      color: #FF3D00;
+      font-weight: 800;
+    }
+
+    .services {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 30px;
+    }
+
+    .service-card {
+      background-color: #1A1A1A;
+      padding: 40px 30px;
+      border-radius: 18px;
+      text-align: center;
+      transition: all 0.4s;
+      border: 2px solid transparent;
+    }
+
+    .service-card:hover {
+      transform: translateY(-12px);
+      border-color: #FF3D00;
+      box-shadow: 0 25px 50px rgba(255, 61, 0, 0.25);
+    }
+
+    .service-card h3 {
+      font-size: 1.7rem;
+      margin: 20px 0 10px;
+    }
+
+    .price {
+      font-size: 2rem;
+      font-weight: 700;
+      color: #FF3D00;
+    }
+
+    .gallery {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+      gap: 25px;
+    }
+
+    .gallery img {
+      width: 100%;
+      height: 320px;
+      object-fit: cover;
+      border-radius: 15px;
+      transition: transform 0.4s ease;
+    }
+
+    .gallery img:hover {
+      transform: scale(1.06);
+    }
+
+    footer {
+      background-color: #0A0A0A;
+      padding: 80px 8% 40px;
+      text-align: center;
+    }
+
+    .contact-info {
+      font-size: 1.25rem;
+      margin: 35px 0;
+    }
+
+    .contact-info a {
+      color: #FF3D00;
+      text-decoration: none;
+    }
+
+    .contact-info a:hover {
+      text-decoration: underline;
+    }
